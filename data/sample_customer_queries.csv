@@ -1,0 +1,7 @@
+ticket_id,customer_message,agent_reply
+CS001,"I was charged twice for my subscription and need a refund urgently.","I understand the duplicate charge is frustrating. I will check the billing record and update you within one business day."
+CS002,"How can I change the email address on my account?","You can update your email from Account Settings. Open Profile, choose Email, and follow the verification steps."
+CS003,"The app keeps crashing when I try to upload a document. This is really annoying.","Sorry you are experiencing crashes. Please share your app version and device model so we can investigate. I will keep the ticket open."
+CS004,"Thank you, the team solved my issue quickly. Great service!","You're welcome. I'm glad we could help. Please contact us again if you need anything else."
+CS005,"I have not received my order and nobody has responded to my previous messages.","I am sorry for the delay. I will trace the order and send you an update by 4 PM today."
+CS006,"Can you explain how to download my monthly invoice?","Go to Billing, select Invoices, and choose Download PDF beside the relevant month."
